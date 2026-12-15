@@ -1,0 +1,330 @@
+{
+  "$description": "Component tokens (dp/pt, seconds). Radius and text-style values name tokens in shape-scale.json and typography.json. Ported from the Compose Material3 *Tokens files.",
+  "button": {
+    "$source": "ButtonXSmallTokens ... ButtonXLargeTokens",
+    "sizes": {
+      "extraSmall": {
+        "height": 32,
+        "padding": 12,
+        "iconPadding": 12,
+        "iconSize": 20,
+        "iconSpacing": 4,
+        "squareRadius": "medium",
+        "pressedRadius": "small",
+        "outlineWidth": 1,
+        "textStyle": "labelLarge"
+      },
+      "small": {
+        "height": 40,
+        "padding": 16,
+        "iconPadding": 12,
+        "iconSize": 20,
+        "iconSpacing": 8,
+        "squareRadius": "medium",
+        "pressedRadius": "small",
+        "outlineWidth": 1,
+        "textStyle": "labelLarge"
+      },
+      "medium": {
+        "height": 56,
+        "padding": 24,
+        "iconPadding": 24,
+        "iconSize": 24,
+        "iconSpacing": 8,
+        "squareRadius": "large",
+        "pressedRadius": "medium",
+        "outlineWidth": 1,
+        "textStyle": "titleMedium"
+      },
+      "large": {
+        "height": 96,
+        "padding": 48,
+        "iconPadding": 48,
+        "iconSize": 32,
+        "iconSpacing": 12,
+        "squareRadius": "extraLarge",
+        "pressedRadius": "large",
+        "outlineWidth": 2,
+        "textStyle": "headlineSmall"
+      },
+      "extraLarge": {
+        "height": 136,
+        "padding": 64,
+        "iconPadding": 64,
+        "iconSize": 40,
+        "iconSpacing": 16,
+        "squareRadius": "extraLarge",
+        "pressedRadius": "large",
+        "outlineWidth": 3,
+        "textStyle": "headlineLarge"
+      }
+    }
+  },
+  "buttonGroup": {
+    "$source": "ButtonGroupDefaults",
+    "connectedGap": 2,
+    "standardGap": 12,
+    "innerRadius": "small",
+    "innerPressedRadius": "extraSmall",
+    "standardPressedGrow": 0.15
+  },
+  "splitButton": {
+    "$source": "SplitButtonDefaults",
+    "gap": 2,
+    "innerRadius": "extraSmall",
+    "innerPressedRadius": "medium"
+  },
+  "iconButton": {
+    "$source": "IconButtonDefaults, *IconButtonTokens",
+    "sizes": {
+      "extraSmall": {
+        "height": 32,
+        "iconSize": 20,
+        "padding": {
+          "narrow": 4,
+          "standard": 6,
+          "wide": 10
+        },
+        "squareRadius": "medium",
+        "pressedRadius": "small",
+        "selectedRadius": "medium",
+        "outlineWidth": 1
+      },
+      "small": {
+        "height": 40,
+        "iconSize": 24,
+        "padding": {
+          "narrow": 4,
+          "standard": 8,
+          "wide": 14
+        },
+        "squareRadius": "medium",
+        "pressedRadius": "small",
+        "selectedRadius": "medium",
+        "outlineWidth": 1
+      },
+      "medium": {
+        "height": 56,
+        "iconSize": 24,
+        "padding": {
+          "narrow": 12,
+          "standard": 16,
+          "wide": 24
+        },
+        "squareRadius": "large",
+        "pressedRadius": "medium",
+        "selectedRadius": "large",
+        "outlineWidth": 1
+      },
+      "large": {
+        "height": 96,
+        "iconSize": 32,
+        "padding": {
+          "narrow": 16,
+          "standard": 32,
+          "wide": 48
+        },
+        "squareRadius": "extraLarge",
+        "pressedRadius": "large",
+        "selectedRadius": "extraLarge",
+        "outlineWidth": 2
+      },
+      "extraLarge": {
+        "height": 136,
+        "iconSize": 40,
+        "padding": {
+          "narrow": 32,
+          "standard": 48,
+          "wide": 72
+        },
+        "squareRadius": "extraLarge",
+        "pressedRadius": "large",
+        "selectedRadius": "extraLarge",
+        "outlineWidth": 3
+      }
+    }
+  },
+  "fab": {
+    "$source": "FabBaselineTokens, FabMediumTokens, FabLargeTokens",
+    "sizes": {
+      "baseline": {
+        "size": 56,
+        "iconSize": 24,
+        "radius": "large",
+        "padding": 16,
+        "iconSpacing": 8,
+        "textStyle": "titleMedium"
+      },
+      "medium": {
+        "size": 80,
+        "iconSize": 28,
+        "radius": "largeIncreased",
+        "padding": 26,
+        "iconSpacing": 16,
+        "textStyle": "titleLarge"
+      },
+      "large": {
+        "size": 96,
+        "iconSize": 32,
+        "radius": "extraLarge",
+        "padding": 28,
+        "iconSpacing": 20,
+        "textStyle": "headlineSmall"
+      }
+    }
+  },
+  "slider": {
+    "$source": "SliderTokens (XS ... XL)",
+    "sizes": {
+      "extraSmall": {
+        "trackHeight": 16,
+        "handleHeight": 44,
+        "trackRadius": 8,
+        "insetIconSize": 0
+      },
+      "small": {
+        "trackHeight": 24,
+        "handleHeight": 44,
+        "trackRadius": 8,
+        "insetIconSize": 0
+      },
+      "medium": {
+        "trackHeight": 40,
+        "handleHeight": 52,
+        "trackRadius": 12,
+        "insetIconSize": 24
+      },
+      "large": {
+        "trackHeight": 56,
+        "handleHeight": 68,
+        "trackRadius": 16,
+        "insetIconSize": 24
+      },
+      "extraLarge": {
+        "trackHeight": 96,
+        "handleHeight": 108,
+        "trackRadius": 28,
+        "insetIconSize": 32
+      }
+    }
+  },
+  "loadingIndicator": {
+    "$source": "LoadingIndicatorDefaults",
+    "containerSize": 48,
+    "indicatorSize": 38,
+    "shapes": [
+      "softBurst",
+      "cookie9Sided",
+      "pentagon",
+      "pill",
+      "sunny",
+      "cookie4Sided",
+      "oval"
+    ],
+    "globalRotationDuration": 4.666,
+    "morphInterval": 0.65,
+    "morphSpring": {
+      "dampingRatio": 0.6,
+      "stiffness": 200,
+      "visibilityThreshold": 0.1
+    }
+  },
+  "wavyProgress": {
+    "$source": "WavyProgressIndicatorDefaults",
+    "linearAmplitude": 3,
+    "linearDeterminateWavelength": 40,
+    "linearIndeterminateWavelength": 20,
+    "circularAmplitude": 1.6,
+    "circularWavelength": 15,
+    "stopSize": 4,
+    "amplitudeDuration": 0.5,
+    "progressDuration": 0.5
+  },
+  "avatar": {
+    "$source": "M3EKit Labs",
+    "sizes": {
+      "small": {
+        "size": 32,
+        "textStyle": "labelMedium"
+      },
+      "medium": {
+        "size": 40,
+        "textStyle": "titleSmall"
+      },
+      "large": {
+        "size": 56,
+        "textStyle": "titleMedium"
+      },
+      "extraLarge": {
+        "size": 96,
+        "textStyle": "headlineSmall"
+      }
+    },
+    "shape": "circle",
+    "containerColor": "primaryContainer",
+    "contentColor": "onPrimaryContainer",
+    "statusSize": 0.26,
+    "statusColor": "#1E8E3E",
+    "statusRingWidth": 2
+  },
+  "avatarGroup": {
+    "$source": "M3EKit Labs",
+    "overlap": 0.25,
+    "ringWidth": 2,
+    "max": 4,
+    "overflowShape": "pill",
+    "overflowContainerColor": "tertiaryContainer",
+    "overflowContentColor": "onTertiaryContainer"
+  },
+  "rating": {
+    "$source": "M3EKit Labs",
+    "count": 5,
+    "itemSize": 40,
+    "gap": 4,
+    "emptyShape": "circle",
+    "emptyScale": 0.5,
+    "emptyStrokeWidth": 2,
+    "emptyColor": "outline",
+    "filledShape": "star",
+    "filledColor": "primary"
+  },
+  "skeleton": {
+    "$source": "M3EKit Labs",
+    "color": "surfaceContainerHighest",
+    "lineHeight": 12,
+    "lineSpacing": 8,
+    "minOpacity": 0.45,
+    "pulseDuration": 1.4
+  },
+  "stepper": {
+    "$source": "M3EKit Labs",
+    "indicatorSize": 40,
+    "lineThickness": 3,
+    "labelSpacing": 6,
+    "shape": "circle",
+    "completedShape": "softBurst",
+    "completedContainerColor": "primary",
+    "completedContentColor": "onPrimary",
+    "activeContainerColor": "primaryContainer",
+    "activeContentColor": "onPrimaryContainer",
+    "upcomingContainerColor": "surfaceContainerHighest",
+    "upcomingContentColor": "onSurfaceVariant",
+    "lineColor": "outlineVariant",
+    "completedLineColor": "primary",
+    "labelStyle": "labelLarge"
+  },
+  "expandableList": {
+    "$source": "M3EKit Labs",
+    "gap": 2,
+    "expandedGap": 8,
+    "outerRadius": "largeIncreased",
+    "innerRadius": "extraSmall",
+    "expandedRadius": "extraLarge",
+    "containerColor": "surfaceContainerHigh",
+    "expandedContainerColor": "secondaryContainer",
+    "headerMinHeight": 56,
+    "padding": 16,
+    "headerStyle": "titleMedium",
+    "bodyStyle": "bodyMedium"
+  }
+}

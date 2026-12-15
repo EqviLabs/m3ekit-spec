@@ -1,0 +1,125 @@
+{
+  "$description": "M3 Expressive type scale. Each role also has an emphasized variant with emphasizedFontWeight. brand roles use the brand font family.",
+  "roles": {
+    "displayLarge": {
+      "fontSize": 57,
+      "lineHeight": 64,
+      "letterSpacing": -0.25,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "displayMedium": {
+      "fontSize": 45,
+      "lineHeight": 52,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "displaySmall": {
+      "fontSize": 36,
+      "lineHeight": 44,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "headlineLarge": {
+      "fontSize": 32,
+      "lineHeight": 40,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "headlineMedium": {
+      "fontSize": 28,
+      "lineHeight": 36,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "headlineSmall": {
+      "fontSize": 24,
+      "lineHeight": 32,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "titleLarge": {
+      "fontSize": 22,
+      "lineHeight": 28,
+      "letterSpacing": 0,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": true
+    },
+    "titleMedium": {
+      "fontSize": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0.15,
+      "fontWeight": 500,
+      "emphasizedFontWeight": 700,
+      "brand": false
+    },
+    "titleSmall": {
+      "fontSize": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0.1,
+      "fontWeight": 500,
+      "emphasizedFontWeight": 700,
+      "brand": false
+    },
+    "bodyLarge": {
+      "fontSize": 16,
+      "lineHeight": 24,
+      "letterSpacing": 0.5,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": false
+    },
+    "bodyMedium": {
+      "fontSize": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0.25,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": false
+    },
+    "bodySmall": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0.4,
+      "fontWeight": 400,
+      "emphasizedFontWeight": 500,
+      "brand": false
+    },
+    "labelLarge": {
+      "fontSize": 14,
+      "lineHeight": 20,
+      "letterSpacing": 0.1,
+      "fontWeight": 500,
+      "emphasizedFontWeight": 700,
+      "brand": false
+    },
+    "labelMedium": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "letterSpacing": 0.5,
+      "fontWeight": 500,
+      "emphasizedFontWeight": 700,
+      "brand": false
+    },
+    "labelSmall": {
+      "fontSize": 11,
+      "lineHeight": 16,
+      "letterSpacing": 0.5,
+      "fontWeight": 500,
+      "emphasizedFontWeight": 700,
+      "brand": false
+    }
+  }
+}

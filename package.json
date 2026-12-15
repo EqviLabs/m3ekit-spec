@@ -1,0 +1,14 @@
+{
+  "name": "m3ekit-spec",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single source of truth for M3EKit tokens and shapes. Generates the Swift, Dart, TypeScript and Kotlin token files of every package.",
+  "type": "module",
+  "scripts": {
+    "gen": "node scripts/gen.mjs",
+    "check": "node scripts/gen.mjs --check",
+    "seed-fixtures": "node scripts/gen-seed-fixtures.mjs && node scripts/gen.mjs",
+    "fixtures": "cd ../swift && M3E_WRITE_FIXTURES=$PWD/../spec/fixtures/shapes.json swift test --filter ShapeFixtureTests && cd ../spec && node scripts/gen.mjs"
+  },
+  "license": "MIT"
+}

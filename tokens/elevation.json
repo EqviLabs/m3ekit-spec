@@ -1,0 +1,19 @@
+{
+  "$description": "Elevation levels (dp) and state-layer opacities.",
+  "elevation": {
+    "level0": 0,
+    "level1": 1,
+    "level2": 3,
+    "level3": 6,
+    "level4": 8,
+    "level5": 12
+  },
+  "stateLayerOpacity": {
+    "hover": 0.08,
+    "focus": 0.1,
+    "pressed": 0.1,
+    "dragged": 0.16,
+    "disabledContainer": 0.1,
+    "disabledContent": 0.38
+  }
+}

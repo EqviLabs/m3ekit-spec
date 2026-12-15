@@ -1,0 +1,15 @@
+{
+  "$description": "M3EKit Labs shapes: extra shapes in the M3 Expressive style that are not in Google's set. Same format as material.json. Names must not clash with material.json. Each one was checked against all 35 Google shapes before it was added, so none is a near copy.",
+  "source": "M3EKit Labs",
+  "shapes": {
+    "star": {"label":"star","star":{"vertices":5,"innerRadius":0.5,"rounding":0.12},"rotate":-90},
+    "plus": {"label":"plus","custom":{"points":[[0.34,0.02,0.12],[0.66,0.02,0.12],[0.66,0.34,0.1]],"reps":4}},
+    "drop": {"label":"drop","custom":{"points":[[0.5,0,0.08],[0.94,0.6,0.5],[0.5,1,0.5],[0.06,0.6,0.5]],"reps":1}},
+    "leaf": {"label":"leaf","custom":{"points":[[0.06,0.94,0.04],[0.14,0.2,0.7],[0.94,0.06,0.04],[0.8,0.86,0.7]],"reps":1}},
+    "shield": {"label":"shield","custom":{"points":[[0.5,0.04,0.3],[0.92,0.14,0.12],[0.86,0.6,0.5],[0.5,0.98,0.08],[0.14,0.6,0.5],[0.08,0.14,0.12]],"reps":1}},
+    "hexagon": {"label":"hexagon","polygon":{"vertices":6,"rounding":0.2}},
+    "octagon": {"label":"octagon","polygon":{"vertices":8,"rounding":0.12},"rotate":22.5},
+    "club": {"label":"club","custom":{"reps":1,"points":[[0.18,-0.054,0.5],[0.82,-0.054,0.5],[0.742,0.36,0.04],[1.14,0.5,0.5],[0.82,1.054,0.5],[0.56,0.66,0.06],[0.68,1.02,0.04],[0.32,1.02,0.04],[0.44,0.66,0.06],[0.18,1.054,0.5],[-0.14,0.5,0.5],[0.258,0.36,0.04]]}},
+    "spade": {"label":"spade","custom":{"reps":1,"points":[[0.5,0,0.13],[1.1,0.6,1],[0.84,0.86,0.95],[0.56,0.66,0.06],[0.68,1.02,0.04],[0.32,1.02,0.04],[0.44,0.66,0.06],[0.16,0.86,0.95],[-0.1,0.6,1]]}}
+  }
+}
